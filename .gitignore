@@ -1,0 +1,7 @@
+raw/full_labeled.csv
+private/answers.csv
+working/submission.csv
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/

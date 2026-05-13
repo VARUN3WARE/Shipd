@@ -1,0 +1,6 @@
+# FluxRisk-2026 challenge grading configuration
+metric_name: f1_binary
+direction: maximize
+score_range:
+  min: 0.0
+  max: 1.0
